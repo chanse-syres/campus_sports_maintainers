@@ -12,7 +12,7 @@
     "athleticsUrl": "https://gocreighton.com/",
     "membershipSourceUrl": "https://web3.ncaa.org/directory/orgDetail?id=169"
   },
-  "generatedAt": "2026-11-15T21:10:44.887Z",
+  "generatedAt": "2026-12-29T10:50:50.890Z",
   "sports": {
     "baseball": {
       "sponsored": true,
@@ -25,12 +25,24 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/baseball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "097d81bbb20d245baff5516b",
+            "title": "Magers Earns All-BIG EAST Preseason Honor, Bluejays Picked Fourth",
+            "url": "https://gocreighton.com/news/2026/12/17/baseball-magers-earns-all-big-east-preseason-honor-bluejays-picked-fourth",
+            "publishedAt": "2026-12-17T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F16%2F26_BSB_Preseason_ranking_horizontal.png&width=720&height=405&type=webp",
+            "imageAlt": "BSB-27-Graphic",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/baseball"
+          },
           {
             "id": "684c22ad7bccd7b63e33d8e7",
             "title": "Creighton Baseball Unveils 2027 Schedule",
@@ -73,7 +85,7 @@
             "url": "https://gocreighton.com/news/2026/6/14/creighton-baseball-announces-hiring-of-john-hendry-as-assistant-coach",
             "publishedAt": "2026-06-14T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F6%2F15%2FNew_Hire_10191299.png&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/6/15/New_Hire_10191299.png",
             "imageAlt": "Hendry Hiring Graphic",
             "author": "Glen Sisk",
             "publisher": "Creighton University Athletics",
@@ -167,32 +179,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/baseball",
             "reason": null,
-            "recordCount": 11
+            "recordCount": 12
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-baseball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/baseball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -201,7 +213,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -210,7 +222,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -219,7 +231,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -228,7 +240,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -237,7 +249,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -256,12 +268,132 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-basketball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "223a4e44cd6ea5603e0d202e",
+            "title": "Men's Basketball Closes 2026 With New Year's Eve Game vs. Marquette",
+            "url": "https://gocreighton.com/news/2026/12/27/mens-basketball-closes-2026-with-new-years-eve-game-vs-marquette",
+            "publishedAt": "2026-12-27T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F27%2Fmarq-widest.png&width=720&height=405&type=webp",
+            "imageAlt": "Creighton MBB Preview vs. Marquette",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "b510e0a1b18bcd7ffcc58ce0",
+            "title": "Men's Basketball Drops BIG EAST Battle at Xavier",
+            "url": "https://gocreighton.com/news/2026/12/22/mens-basketball-at-xavier",
+            "publishedAt": "2026-12-22T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F22%2FUSATSI_30651902.jpg&width=720&height=405&type=webp",
+            "imageAlt": "Oswin Erhunmwunse",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "d5a853beb99bb0983ce200da",
+            "title": "Harmon Named BIG EAST Freshman of the Week",
+            "url": "https://gocreighton.com/news/2026/12/21/mens-basketball-harmon-named-big-east-freshman-of-the-week",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F20%2F26_MBB_BJ_FOTW_Katrelle_16x9.png&width=720&height=405&type=webp",
+            "imageAlt": "Katrelle Harmon Freshman of the Week",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "94e8d087821432775c3ed4b8",
+            "title": "Men's Basketball Plays First BIG EAST Road Game Tuesday",
+            "url": "https://gocreighton.com/news/2026/12/21/mens-basketball-plays-first-big-east-road-game-tuesday",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F20%2Fx-preview-horizontal.png&width=720&height=405&type=webp",
+            "imageAlt": "Creighton MBB Preview at Xavier",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "3fed05ffba96deee121343dc",
+            "title": "Men's Basketball Bounces Villanova in BIG EAST Opener",
+            "url": "https://gocreighton.com/news/2026/12/19/mens-basketball-bounces-villanova-in-big-east-opener",
+            "publishedAt": "2026-12-19T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F19%2F12.19.26_MBB_VsNova-_CSteele-36.jpg&width=720&height=405&type=webp",
+            "imageAlt": "Jasen Green",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "d4d7c65c75d416a98208ab6a",
+            "title": "Men's Basketball Opens BIG EAST Play on Saturday vs. Villanova",
+            "url": "https://gocreighton.com/news/2026/12/17/mens-basketball-opens-big-east-play-on-saturday-vs-villanova",
+            "publishedAt": "2026-12-17T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/17/villanova-vert.png",
+            "imageAlt": "Creighton MBB vs. Villanova Preview Graphic",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "b646da63f64a5483fed3ef1f",
+            "title": "Second Half Surge Powers Men's Basketball Past Mount St. Mary's, 85-53",
+            "url": "https://gocreighton.com/news/2026/12/15/second-half-surge-powers-mens-basketball-past-mount-st-marys-85-53",
+            "publishedAt": "2026-12-15T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/15/12-15-2026_MBB_vs_MT_SAINT_MARYS_NB-03913__1__FQ1Uq.jpg",
+            "imageAlt": "Second Half Surge Powers Men&#39;s Basketball Past Mount St. Mary&#39;s, 85-53 Image",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "2ef37651175bb85830942806",
+            "title": "Men's Hoops Closes Non-Conference Slate on Tuesday",
+            "url": "https://gocreighton.com/news/2026/12/14/mens-basketball-mens-hoops-closes-non-conference-slate-on-tuesday",
+            "publishedAt": "2026-12-14T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/13/Artboard_2-MSM-wide.png",
+            "imageAlt": "MBB preview graphic vs. Mount St. Mary&#39;s",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "3e368ba1e7ee638fe0660684",
+            "title": "Men's Basketball Digs In, Tops Gonzaga",
+            "url": "https://gocreighton.com/news/2026/12/12/mens-basketball-digs-in-tops-gonzaga",
+            "publishedAt": "2026-12-12T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/13/2026-12-12_CUMBB_vs_Gonzaga-070_VzGHK.jpg",
+            "imageAlt": "Men&#39;s Basketball Digs In, Tops Gonzaga Image",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
+          {
+            "id": "fe80a0d7a10c50f81a7229c0",
+            "title": "Men's Hoops Hosts Gonzaga Rematch on Saturday Night",
+            "url": "https://gocreighton.com/news/2026/12/10/mens-basketball-mens-hoops-hosts-gonzaga-rematch-on-saturday-night",
+            "publishedAt": "2026-12-10T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/10/gonzaga-wide.png",
+            "imageAlt": "Creighton vs. Gonzaga preview",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball"
+          },
           {
             "id": "d6d923222aadb3496d69cd65",
             "title": "Men's Basketball Meets Iowa on Sunday in Des Moines",
@@ -273,7 +405,7 @@
             "author": null,
             "publisher": "Creighton University Athletics",
             "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball",
-            "metadataCheckedAt": "2026-11-12T16:57:41.170Z"
+            "metadataCheckedAt": "2026-12-29T10:50:50.890Z"
           },
           {
             "id": "2d4f294bac0bf0b955aa92c4",
@@ -515,7 +647,7 @@
             "author": null,
             "publisher": "Creighton University Athletics",
             "discoverySourceUrl": "https://gocreighton.com/sports/mens-basketball",
-            "metadataCheckedAt": "2026-11-14T00:59:50.940Z"
+            "metadataCheckedAt": "2026-12-29T10:50:50.890Z"
           },
           {
             "id": "136f00371b2099071070c5d4",
@@ -593,40 +725,40 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-basketball",
             "reason": null,
-            "recordCount": 25
+            "recordCount": 35
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 2
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-basketball/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -635,7 +767,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -644,7 +776,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -653,7 +785,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -662,7 +794,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -671,7 +803,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -690,12 +822,132 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-basketball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "069e3baab10d19fefd16ebf5",
+            "title": "WBB Preview: Bluejays Close Out 2026 at Seton Hall",
+            "url": "https://gocreighton.com/news/2026/12/28/womens-basketball-wbb-preview-bluejays-close-out-2026-at-seton-hall",
+            "publishedAt": "2026-12-28T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F28%2F1920x1080_Game_Preview.png&width=720&height=405&type=webp",
+            "imageAlt": "WBB26-14-SHU1",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "5ec4eb1410387c373dc9fc6a",
+            "title": "Women's Basketball Falls to Butler in Overtime, 78-71",
+            "url": "https://gocreighton.com/news/2026/12/22/womens-basketball-falls-to-butler-in-overtime-78-71",
+            "publishedAt": "2026-12-22T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F22%2F12-22-26_vs_Butler_DVascon-26.jpg&width=720&height=405&type=webp",
+            "imageAlt": "WBB Team-BUtler",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "8f2b7519c24a8364d9b19abc",
+            "title": "Women's Basketball Faces Butler at Home on Tuesday",
+            "url": "https://gocreighton.com/news/2026/12/21/womens-basketball-faces-butler-at-home-on-tuesday",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F21%2F1920x1080_Game_Preview.png&width=720&height=405&type=webp",
+            "imageAlt": "WBB26-13-Butler",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "bee3407977ec7f61113a7eb7",
+            "title": "Holloway's Double-Double Guides Women's Basketball to 91-71 Win at DePaul",
+            "url": "https://gocreighton.com/news/2026/12/20/womens-basketball-wbb-recap-at-depaul",
+            "publishedAt": "2026-12-20T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F20%2FWBB_VS_DEPAUL-22.jpg&width=720&height=405&type=webp",
+            "imageAlt": "Holloway-DeP1-CC-1",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "8d8589582cdaed53b1b00626",
+            "title": "WBB Preview: Bluejays Travel to DePaul for Sunday Showdown",
+            "url": "https://gocreighton.com/news/2026/12/18/womens-basketball-wbb-preview-bluejays-travel-to-depaul-for-sunday-showdown",
+            "publishedAt": "2026-12-18T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F17%2F1920x1080_Game_Preview.png&width=720&height=405&type=webp",
+            "imageAlt": "WBB26-12-DePaul Preview",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "f6e527a1543e5b394b18363f",
+            "title": "Women's Basketball Downed 85-52 at #11 Connecticut",
+            "url": "https://gocreighton.com/news/2026/12/16/womens-basketball-downed-85-52-at-11-connecticut",
+            "publishedAt": "2026-12-16T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/16/WBB_at_UCONN-24.jpg",
+            "imageAlt": "Holloway-Conn-CC-1",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "32b808db0aeddcb41f5152c8",
+            "title": "WBB Preview: Creighton Opens BIG EAST Play At #11 Connecticut",
+            "url": "https://gocreighton.com/news/2026/12/15/womens-basketball-wbb-preview-creighton-opens-big-east-play-at-11-connecticut",
+            "publishedAt": "2026-12-15T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/15/1920x1080_Game_Preview.png",
+            "imageAlt": "WBB26-11-Connecticut",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "3b3254acc7af1c0a016d2f78",
+            "title": "Women's Basketball Comes Up Just Short Against Kansas State, 64-63",
+            "url": "https://gocreighton.com/news/2026/12/12/womens-basketball-comes-up-just-short-against-kansas-state-64-63",
+            "publishedAt": "2026-12-12T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/12/WBB_vs_KSTATE-14.jpg",
+            "imageAlt": "Zediker-KSU-CC-1",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "b7e3c64dd578d675271b7cd3",
+            "title": "WBB Preview: Bluejays Face Kansas State in St. Joseph's on Saturday",
+            "url": "https://gocreighton.com/news/2026/12/10/womens-basketball-wbb-preview-bluejays-face-kansas-state-in-st-josephs-on-saturday",
+            "publishedAt": "2026-12-10T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/10/WBB26-10-Game_Preview.png",
+            "imageAlt": "WBB26-10-KSU",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
+          {
+            "id": "dd7986d76828ff217e4b8578",
+            "title": "Fourth Quarter Run Carries Women's Basketball Past Drake, 62-50",
+            "url": "https://gocreighton.com/news/2026/12/5/fourth-quarter-run-carries-womens-basketball-past-drake",
+            "publishedAt": "2026-12-05T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/5/12-5_WBB-15.jpg",
+            "imageAlt": "Ava Zediker",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-basketball"
+          },
           {
             "id": "3fb63e2aedea69182debf8e6",
             "title": "Women's Basketball Faces Northern Iowa on Sunday",
@@ -977,32 +1229,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-basketball",
             "reason": null,
-            "recordCount": 23
+            "recordCount": 33
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1011,7 +1263,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1020,7 +1272,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1029,7 +1281,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1038,7 +1290,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1047,7 +1299,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1066,8 +1318,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-cross-country",
         "season": null,
         "reason": null,
@@ -1196,24 +1448,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-cross-country",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1222,7 +1474,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1231,7 +1483,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1240,7 +1492,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1249,7 +1501,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1258,7 +1510,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1277,8 +1529,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-golf",
         "season": null,
         "reason": null,
@@ -1390,7 +1642,7 @@
             "author": null,
             "publisher": "Creighton University Athletics",
             "discoverySourceUrl": "https://gocreighton.com/sports/mens-golf",
-            "metadataCheckedAt": "2026-11-14T00:59:50.940Z"
+            "metadataCheckedAt": "2026-12-29T10:50:50.890Z"
           },
           {
             "id": "d19a0cb12270c8e618ce4198",
@@ -1408,24 +1660,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-golf",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1434,7 +1686,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1443,7 +1695,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1452,7 +1704,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1461,7 +1713,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1470,7 +1722,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1489,19 +1741,127 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-soccer",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "3024ab4337cbf77ed2c9095a",
+            "title": "Reed and Kokoszka Selected in MLS SuperDraft",
+            "url": "https://gocreighton.com/news/2026/12/21/mens-soccer-reed-and-kokoszka-selected-in-mls-superdraft",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F21%2F26_MSOC_Drafted_THUMBNAIL.png&width=720&height=405&type=webp",
+            "imageAlt": "MSOC26-Draft",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "f5a8842e3c9dc614ac30ee6a",
+            "title": "Men's Soccer Add Johann Ortiz",
+            "url": "https://gocreighton.com/news/2026/12/14/mens-soccer-add-johann-ortiz",
+            "publishedAt": "2026-12-14T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F10%2F09-18-2026_MSOC_VS_Providence_JM-9.jpg&width=720&height=405&type=webp",
+            "imageAlt": "MS26-General",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "c3fcd813b440493af0378a61",
+            "title": "Reed Earns Second Team All-America Honors from United Soccer Coaches",
+            "url": "https://gocreighton.com/news/2026/12/10/mens-soccer-reed-earns-second-team-all-america-honors-from-united-soccer-coaches",
+            "publishedAt": "2026-12-10T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F10%2FIMG_9909.PNG&width=720&height=405&type=webp",
+            "imageAlt": "Reed-AA-26",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "85fe6af2e5a6efa9ca95021e",
+            "title": "Men's Soccer Puts Four on United Soccer Coaches All-Region Teams",
+            "url": "https://gocreighton.com/news/2026/12/8/mens-soccer-puts-four-on-united-soccer-coaches-all-region-teams",
+            "publishedAt": "2026-12-08T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F8%2FMSOC_United_Soccer_Coaches_East_Region_Teams_16x9.png&width=720&height=405&type=webp",
+            "imageAlt": "MSOC26-All-Region",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "6208a4610fcd11d25fdd7f97",
+            "title": "Men's Soccer Inks Seven During the Fall",
+            "url": "https://gocreighton.com/news/2026/11/30/mens-soccer-inks-seven-on-fall-signing-day",
+            "publishedAt": "2026-11-30T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F10%2FMorrison-MM-2.jpeg&width=720&height=405&type=webp",
+            "imageAlt": "Morrison-MM-1",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "228da7554901dd95965b0e3b",
+            "title": "Three Bluejays Represent Men's Soccer on CSC Academic All-District Team",
+            "url": "https://gocreighton.com/news/2026/11/25/three-bluejays-represent-mens-soccer-on-csc-academic-all-district-team",
+            "publishedAt": "2026-11-25T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/19/G18A0373.jpg",
+            "imageAlt": "Crowd-NCAA-Omaha",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "382b0c1afc0b86453ec3003d",
+            "title": "Men's Soccer Falls to Mavericks in NCAA Tournament, 2-0",
+            "url": "https://gocreighton.com/news/2026/11/19/mens-soccer-recap",
+            "publishedAt": "2026-11-19T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/19/G18A0373.jpg",
+            "imageAlt": "Crowd-NCAA-Omaha",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "5fca98079920bd892e66f84b",
+            "title": "Men's Soccer Hosts Omaha In NCAA Tournament Opening Round",
+            "url": "https://gocreighton.com/news/2026/11/18/mens-soccer-hosts-omaha-in-ncaa-tournament-opening-round",
+            "publishedAt": "2026-11-18T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/18/MSOC_Preview_11113475.png",
+            "imageAlt": "MSOC26-NCAA-1",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
+          {
+            "id": "c193e2f49dec42edb7429821",
+            "title": "Men's Soccer Dancing for the 27th Time, Bluejays to Host Omaha",
+            "url": "https://gocreighton.com/news/2026/11/16/mens-soccer-dancing-for-the-27th-time-bluejays-to-host",
+            "publishedAt": "2026-11-16T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/16/261116_MSOC_Selection_Show-1.jpg",
+            "imageAlt": "MSOC Selection Show 2026",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-soccer"
+          },
           {
             "id": "8c41434a573946b0179830d9",
             "title": "#8 Men's Soccer Drops 4-0 Decision to #4 Akron in BIG EAST Semifinals",
             "url": "https://gocreighton.com/news/2026/11/12/-8-mens-soccer-drops-4-0-decision-to-4-akron-in-big-east-semifinals",
             "publishedAt": "2026-11-12T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F12%2F20261112_UAvCU_RS_5095.JPG&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/12/20261112_UAvCU_RS_5095.JPG",
             "imageAlt": "BET-MS26-1",
             "author": "Glen Sisk",
             "publisher": "Creighton University Athletics",
@@ -2003,32 +2363,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-soccer",
             "reason": null,
-            "recordCount": 42
+            "recordCount": 51
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.m.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2037,7 +2397,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2046,7 +2406,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2055,7 +2415,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2064,7 +2424,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2073,7 +2433,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2092,12 +2452,24 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-tennis",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "317d39e403c3706c59950223",
+            "title": "Men’s Tennis Announces 2027 Spring Schedule",
+            "url": "https://gocreighton.com/news/2026/11/18/mens-tennis-mens-tennis-announces-2027-spring-schedule",
+            "publishedAt": "2026-11-18T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F18%2F26_27_MTEN_Schedule_horizontal2.png&width=720&height=405&type=webp",
+            "imageAlt": "2027 MTen Schedule",
+            "author": "Patrick Davis",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/mens-tennis"
+          },
           {
             "id": "4f3153931e66fbc06b90f2ba",
             "title": "Saxer & Lustig to Represent BIG EAST at ITA Conference Masters Championship",
@@ -2152,7 +2524,7 @@
             "url": "https://gocreighton.com/news/2026/9/13/mens-tennis-mens-tennis-wraps-up-play-at-augustana-invite-with-doubles-title",
             "publishedAt": "2026-09-13T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F2%2F15%2FCR107625.jpg&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/2/15/CR107625.jpg",
             "imageAlt": "Mathis Dahler",
             "author": "Patrick Davis",
             "publisher": "Creighton University Athletics",
@@ -2234,24 +2606,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-tennis",
             "reason": null,
-            "recordCount": 11
+            "recordCount": 12
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2260,7 +2632,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2269,7 +2641,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2278,7 +2650,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2287,7 +2659,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2296,7 +2668,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2315,8 +2687,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-cross-country",
         "season": null,
         "reason": null,
@@ -2445,24 +2817,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-cross-country",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2471,7 +2843,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2480,7 +2852,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2489,7 +2861,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2498,7 +2870,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2507,7 +2879,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2526,8 +2898,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/mens-cross-country",
         "season": null,
         "reason": null,
@@ -2656,24 +3028,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/mens-cross-country",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2682,7 +3054,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2691,7 +3063,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2700,7 +3072,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2709,7 +3081,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2718,7 +3090,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2737,12 +3109,24 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/softball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "f16b295778f1a625bd5df4cd",
+            "title": "Softball Announces 2027 Schedule",
+            "url": "https://gocreighton.com/news/2026/12/21/softball-announces-2027-schedule",
+            "publishedAt": "2026-12-21T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F21%2FUntitled-1__1_.png&width=720&height=405&type=webp",
+            "imageAlt": "2027 SB Schedule",
+            "author": "Patrick Davis",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/softball"
+          },
           {
             "id": "3d3ac5deab193a60331a6263",
             "title": "Eight Recruits Sign With Bluejay Softball",
@@ -2785,7 +3169,7 @@
             "url": "https://gocreighton.com/news/2026/7/8/softball-adds-three-transfers-for-2027-season",
             "publishedAt": "2026-07-08T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F7%2F8%2FTransfers_Signing_Graphic_Web.jpg&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/7/8/Transfers_Signing_Graphic_Web.jpg",
             "imageAlt": "Softball Transfer Signees",
             "author": "Patrick Davis",
             "publisher": "Creighton University Athletics",
@@ -2879,32 +3263,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/softball",
             "reason": null,
-            "recordCount": 11
+            "recordCount": 12
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-softball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/softball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2913,7 +3297,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2922,7 +3306,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2931,7 +3315,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2940,7 +3324,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2949,7 +3333,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2968,8 +3352,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-cross-country",
         "season": null,
         "reason": null,
@@ -3038,24 +3422,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-cross-country",
             "reason": null,
             "recordCount": 5
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3064,7 +3448,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3073,7 +3457,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3082,7 +3466,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3091,7 +3475,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3100,7 +3484,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3119,12 +3503,24 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-golf",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "b9bf9d811b845bc6b9a9a37b",
+            "title": "Women's Golf Signs Kylie Wachtl",
+            "url": "https://gocreighton.com/news/2026/12/3/womens-golf-signs-kylie-wachtl",
+            "publishedAt": "2026-12-03T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F1%2Fkylie-new-Artboard_2.png&width=720&height=405&type=webp",
+            "imageAlt": "Kylie Wachtl",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-golf"
+          },
           {
             "id": "e6df8d71ba6cd6ecf29b1f31",
             "title": "Women’s Golf Inks Local Duo",
@@ -3179,7 +3575,7 @@
             "url": "https://gocreighton.com/news/2026/9/22/womens-golf-opens-fall-season-at-yellowstone-intercollegiate",
             "publishedAt": "2026-09-22T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F4%2F14%2FDSC04235.JPG&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/4/14/DSC04235.JPG",
             "imageAlt": "Julia Karmazin",
             "author": "Rob Anderson",
             "publisher": "Creighton University Athletics",
@@ -3261,24 +3657,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-golf",
             "reason": null,
-            "recordCount": 11
+            "recordCount": 12
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3287,7 +3683,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3296,7 +3692,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3305,7 +3701,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3314,7 +3710,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3323,7 +3719,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3342,12 +3738,24 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-rowing",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "e687af8c8dffe5f783a1f12b",
+            "title": "Bluejay Rowing Announces Spring Schedule",
+            "url": "https://gocreighton.com/news/2026/12/18/bluejay-rowing-announces-spring-schedule",
+            "publishedAt": "2026-12-18T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F17%2F27_ROW_Shedule_horizontal.png&width=720&height=405&type=webp",
+            "imageAlt": "Rowing 2627 Schedule Spring",
+            "author": "Glen Sisk",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-rowing"
+          },
           {
             "id": "b7e8f4568121fd97591ce2a0",
             "title": "Rowing Closes Fall Season with Decisive Win Over Drake",
@@ -3395,7 +3803,7 @@
             "author": null,
             "publisher": "Creighton University Athletics",
             "discoverySourceUrl": "https://gocreighton.com/sports/womens-rowing",
-            "metadataCheckedAt": "2026-11-11T06:50:30.572Z"
+            "metadataCheckedAt": "2026-12-29T10:50:50.890Z"
           },
           {
             "id": "4d116d752457628965cbbf85",
@@ -3415,7 +3823,7 @@
             "url": "https://gocreighton.com/news/2026/9/26/rowing-opens-2026-27-season-with-win-over-kansas-state",
             "publishedAt": "2026-09-26T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F9%2F26%2F9-26-1.png&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/9/26/9-26-1.png",
             "imageAlt": "9-26-1",
             "author": "Glen Sisk",
             "publisher": "Creighton University Athletics",
@@ -3521,24 +3929,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-rowing",
             "reason": null,
-            "recordCount": 14
+            "recordCount": 15
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/rowing/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3547,7 +3955,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3556,7 +3964,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3565,7 +3973,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3574,7 +3982,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3583,7 +3991,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3602,12 +4010,60 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-soccer",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "997367ea043e379d351e29b8",
+            "title": "Women’s Soccer Welcomes Grad Transfers Curran and Landers",
+            "url": "https://gocreighton.com/news/2026/12/14/womens-soccer-womens-soccer-welcomes-grad-transfers-curran-and-landers",
+            "publishedAt": "2026-12-14T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F14%2FKeira_Rucka_-_16x9.png&width=720&height=405&type=webp",
+            "imageAlt": "Claire Curran and Maddie Landers",
+            "author": "Patrick Davis",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-soccer"
+          },
+          {
+            "id": "55e7519e16d8e73eff0ecb5c",
+            "title": "Women’s Soccer Dzenis Selected to Rejoin Latvia U-19 National Team for UEFA Qualifying Matches",
+            "url": "https://gocreighton.com/news/2026/11/25/womens-soccer-womens-soccer-dzenis-selected-to-rejoin-latvia-u-19-national-team-for-uefa-qualifying-matches",
+            "publishedAt": "2026-11-25T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F25%2F26DzenisAction23_xqtXx.jpg&width=720&height=405&type=webp",
+            "imageAlt": "Kassey Dzenis",
+            "author": "Patrick Davis",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-soccer"
+          },
+          {
+            "id": "99542c4326a68304401d60cb",
+            "title": "Women’s Soccer Lands Four on CSC Academic All-District Team",
+            "url": "https://gocreighton.com/news/2026/11/25/womens-soccer-womens-soccer-lands-four-on-csc-academic-all-district-team",
+            "publishedAt": "2026-11-25T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F25%2F26_WSOC_CSC_AllDistrict_horizontal.jpg&width=720&height=405&type=webp",
+            "imageAlt": "WSoc CSC Academic All-District",
+            "author": "Patrick Davis",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-soccer"
+          },
+          {
+            "id": "e7010f2cbfd24dc8b30540c1",
+            "title": "Women’s Soccer Grace Mann Called Up for U.S. U-19 National Team Training Camp",
+            "url": "https://gocreighton.com/news/2026/11/24/womens-soccer-womens-soccer-grace-mann-called-up-for-us-u-19-national-team-training-camp",
+            "publishedAt": "2026-11-24T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F24%2F26MannAction12_S1xQS.jpg&width=720&height=405&type=webp",
+            "imageAlt": "Grace Mann",
+            "author": "Patrick Davis",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-soccer"
+          },
           {
             "id": "84dc6ab57d4f94b23ba0158b",
             "title": "Women’s Soccer Adds Seven For 2027",
@@ -3626,7 +4082,7 @@
             "url": "https://gocreighton.com/news/2026/11/10/womens-soccer-duray-and-sides-claim-all-big-east-recognition",
             "publishedAt": "2026-11-10T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F10%2FALL_BIG_EAST_WSOC.PNG.jpg&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/10/ALL_BIG_EAST_WSOC.PNG.jpg",
             "imageAlt": "WSOC All-BIG EAST",
             "author": "Patrick Davis",
             "publisher": "Creighton University Athletics",
@@ -3638,7 +4094,7 @@
             "url": "https://gocreighton.com/news/2026/11/9/womens-soccer-anna-bragg-named-big-east-offensive-player-of-the-week",
             "publishedAt": "2026-11-09T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F9%2FOPOW_9x16.jpg&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/9/OPOW_9x16.jpg",
             "imageAlt": "Anna Bragg",
             "author": "Patrick Davis",
             "publisher": "Creighton University Athletics",
@@ -3650,7 +4106,7 @@
             "url": "https://gocreighton.com/news/2026/11/7/womens-soccer-womens-soccer-wraps-up-regular-season-with-3-1-win-over-depaul",
             "publishedAt": "2026-11-07T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F7%2Fdepgoal22-1.jpg&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/7/depgoal22-1.jpg",
             "imageAlt": "Anna Bragg",
             "author": "Patrick Davis",
             "publisher": "Creighton University Athletics",
@@ -3662,7 +4118,7 @@
             "url": "https://gocreighton.com/news/2026/11/5/womens-soccer-womens-soccer-hosts-depaul-in-regular-season-finale-with-postseason-implications-on-the-line",
             "publishedAt": "2026-11-05T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F11%2F5%2FWSOCM_Match_DePaul_Preview.jpg&width=720&height=405&type=webp",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/5/WSOCM_Match_DePaul_Preview.jpg",
             "imageAlt": "WSoc DePaul Preview",
             "author": "Patrick Davis",
             "publisher": "Creighton University Athletics",
@@ -3984,32 +4440,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-soccer",
             "reason": null,
-            "recordCount": 31
+            "recordCount": 35
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4018,7 +4474,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4027,7 +4483,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4036,7 +4492,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4045,7 +4501,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4054,7 +4510,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4073,8 +4529,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-tennis",
         "season": null,
         "reason": null,
@@ -4167,24 +4623,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-tennis",
             "reason": null,
             "recordCount": 7
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4193,7 +4649,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4202,7 +4658,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4211,7 +4667,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4220,7 +4676,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4229,7 +4685,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4248,8 +4704,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-cross-country",
         "season": null,
         "reason": null,
@@ -4318,24 +4774,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-cross-country",
             "reason": null,
             "recordCount": 5
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4344,7 +4800,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4353,7 +4809,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4362,7 +4818,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4371,7 +4827,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4380,7 +4836,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4399,8 +4855,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-cross-country",
         "season": null,
         "reason": null,
@@ -4469,24 +4925,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-cross-country",
             "reason": null,
             "recordCount": 5
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4495,7 +4951,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4504,7 +4960,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4513,7 +4969,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4522,7 +4978,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4531,7 +4987,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4550,12 +5006,132 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-        "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://gocreighton.com/sports/womens-volleyball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "75669a1c26b500eb1021c41e",
+            "title": "Volleyball Adds Rice Transfer Arissa Smith",
+            "url": "https://gocreighton.com/news/2026/12/23/volleyball-adds-rice-graduate-arissa-smith",
+            "publishedAt": "2026-12-23T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F23%2FArissa_Smith_16x9.png&width=720&height=405&type=webp",
+            "imageAlt": "Arissa Smith graphic",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "9b6f5e8e8675727bdee7a75d",
+            "title": "Damrow Earns AVCA All-America Honors",
+            "url": "https://gocreighton.com/news/2026/12/16/volleyball-damrow-earns-avca-all-america-honors",
+            "publishedAt": "2026-12-16T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F15%2FSaigeAllAmerican16x9.png&width=720&height=405&type=webp",
+            "imageAlt": "Saige Damrow - AVCA All-American",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "ccd1edf7a4c6e8bd80417813",
+            "title": "Volleyball Trio Named to CSC Academic All-District Team",
+            "url": "https://gocreighton.com/news/2026/12/15/volleyball-trio-named-to-csc-academic-all-district-team",
+            "publishedAt": "2026-12-15T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F15%2Fbreis-Artboard_2.png&width=720&height=405&type=webp",
+            "imageAlt": "Academic All-District graphic",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "f871d206eff06db6ba5aee1c",
+            "title": "Volleyball Adds Rutgers Transfer Kenzie Dyrstad",
+            "url": "https://gocreighton.com/news/2026/12/12/volleyball-adds-rutgers-transfer-kenzie-dyrstad",
+            "publishedAt": "2026-12-12T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F11%2Fkenzie.png&width=720&height=405&type=webp",
+            "imageAlt": "Kenzie Dyrstad signs",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "362c7c0dc5ea860d16a03c78",
+            "title": "Volleyball Trio Earn All-Region Honors",
+            "url": "https://gocreighton.com/news/2026/12/8/volleyball-trio-earn-all-region-honors",
+            "publishedAt": "2026-12-08T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fd2560u4h06m0te.cloudfront.net%2Fimages%2F2026%2F12%2F8%2FVB_All_Region_Story.png&width=720&height=405&type=webp",
+            "imageAlt": "VB All-Region graphic",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "e4bb6c54d2b687dfbdefb95d",
+            "title": "Volleyball Season Ends in Heartbreak; Dropping 5-Setter at #7 Wisconsin",
+            "url": "https://gocreighton.com/news/2026/12/4/volleyball-at-wisconsin",
+            "publishedAt": "2026-12-04T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/4/VB261204-Wisconsin-011-Katie_Dalton.jpg",
+            "imageAlt": "Katie Dalton",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "01ccd6792430155978547966",
+            "title": "Volleyball Visits No. 7 Wisconsin For Sweet 16 Spot",
+            "url": "https://gocreighton.com/news/2026/12/4/volleyball-visits-no-7-wisconsin-for-sweet-16-spot",
+            "publishedAt": "2026-12-04T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/4/Horizontal_Post-WISC22222222.png",
+            "imageAlt": "Volleyball preview at Wisconsin",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "77ffefe559f5f9528ae9af2d",
+            "title": "Volleyball Handles Ball State in NCAA Tourney Opener",
+            "url": "https://gocreighton.com/news/2026/12/3/volleyball-vs-ball-state",
+            "publishedAt": "2026-12-03T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/3/VB261203-Ball-State-021-Saige_Damrow.jpg",
+            "imageAlt": "Volleyball Handles Ball State in NCAA Tourney Opener Image",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "204c43e9e9beeaf906b6d89e",
+            "title": "Volleyball Ready For Ball State in NCAA Tourney Opener",
+            "url": "https://gocreighton.com/news/2026/12/1/volleyball-ready-for-ball-state-in-ncaa-tourney-opener",
+            "publishedAt": "2026-12-01T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/12/1/Ball-StateHorizontal_Post_copy.png",
+            "imageAlt": "NCAA Volleyball Tourney Preview",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
+          {
+            "id": "198af19eba4d89cf85b122fe",
+            "title": "Volleyball Opens vs. Ball State in 15th Straight NCAA Tournament Trip",
+            "url": "https://gocreighton.com/news/2026/11/29/volleyball-plays-in-15th-straight-ncaa-tournament",
+            "publishedAt": "2026-11-29T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://d2560u4h06m0te.cloudfront.net/images/2026/11/29/11-20-26_The_selection_show_DVascon-5.jpg",
+            "imageAlt": "NCAA Volleyball Selection Show Reaction",
+            "author": "Rob Anderson",
+            "publisher": "Creighton University Athletics",
+            "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball"
+          },
           {
             "id": "e31fe5e4c44957d2f6d37cd0",
             "title": "Volleyball Moves Start Time For Sunday To 6 p.m. Central",
@@ -4796,7 +5372,7 @@
             "author": null,
             "publisher": "Creighton University Athletics",
             "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball",
-            "metadataCheckedAt": "2026-11-14T00:59:50.940Z"
+            "metadataCheckedAt": "2026-12-29T10:50:50.890Z"
           },
           {
             "id": "f2084b52d4b3834954112bb9",
@@ -4881,7 +5457,7 @@
             "author": null,
             "publisher": "Creighton University Athletics",
             "discoverySourceUrl": "https://gocreighton.com/sports/womens-volleyball",
-            "metadataCheckedAt": "2026-11-14T18:21:59.215Z"
+            "metadataCheckedAt": "2026-12-29T10:50:50.890Z"
           },
           {
             "id": "596eb96c6bdfcfe618685843",
@@ -5080,24 +5656,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://gocreighton.com/sports/womens-volleyball",
             "reason": null,
-            "recordCount": 42
+            "recordCount": 52
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-11-15T21:10:44.887Z",
-            "lastSuccessAt": "2026-11-15T21:10:44.887Z",
+            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.ncaa.com/news/volleyball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 1
@@ -5106,7 +5682,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5115,7 +5691,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5124,7 +5700,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5133,7 +5709,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5142,7 +5718,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-11-15T21:10:44.887Z",
+        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
