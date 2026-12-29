@@ -16,9 +16,17 @@
     "catalog": "node scripts/catalog/import-ncaa.mjs",
     "discover": "node scripts/discover-sources.mjs"
   },
+  "workspaces": ["compat/cheerio-domutils"],
   "dependencies": {
     "ajv": "8.20.0",
     "cheerio": "1.2.0",
     "ipaddr.js": "2.5.0"
+  },
+  "overrides": {
+    "cheerio": {
+      "css-what": "8.1.0",
+      "domutils": "4.1.2-compat.1",
+      "parse5": "8.1.1"
+    }
   }
 }
