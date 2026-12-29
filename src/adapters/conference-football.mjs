@@ -21,7 +21,8 @@ export const conferenceNewsSources = Object.freeze({
     url: 'https://soconsports.com/archives.aspx?path=football',
     blockedSourceUrl: 'https://www.ttusports.com/sports/fball/headlines-featured',
     reason: 'University archives deny collector requests with HTTP 405; use reviewed official SoCon coverage.',
-    sports: Object.freeze({ football: 'football', basketball: 'mbball', 'womens-basketball': 'wbball', baseball: 'baseball',
+    // Baseball and women's basketball use the university's verified sport archives.
+    sports: Object.freeze({ football: 'football', basketball: 'mbball',
       'mens-cross-country': 'mcross', 'mens-golf': 'mgolf', 'mens-tennis': 'mten', softball: 'sb',
       'womens-cross-country': 'wcross', 'womens-golf': 'wgolf', 'womens-soccer': 'wsoc',
       'womens-track-indoor': 'witrack', 'womens-track-outdoor': 'wtrack', 'womens-volleyball': 'vb' }),
