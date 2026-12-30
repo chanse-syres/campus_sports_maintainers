@@ -12,7 +12,7 @@
     "athleticsUrl": "https://www.uconnhuskies.com/",
     "membershipSourceUrl": "https://web3.ncaa.org/directory/orgDetail?id=164"
   },
-  "generatedAt": "2026-12-29T10:50:50.890Z",
+  "generatedAt": "2026-12-30T01:29:19.061Z",
   "sports": {
     "baseball": {
       "sponsored": true,
@@ -24,12 +24,12 @@
         "name": "BIG EAST Conference"
       },
       "news": {
-        "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
         "season": null,
-        "reason": null,
+        "reason": "one-or-more-news-sources-degraded",
         "records": [
           {
             "id": "ec7011e7923897b781f36435",
@@ -107,7 +107,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
-            "metadataCheckedAt": "2026-11-14T00:59:50.940Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "5aa6d95dda8c8811560c4282",
@@ -120,7 +120,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
-            "metadataCheckedAt": "2026-11-14T00:59:50.940Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "74c57e11d6e5053fd6ec297e",
@@ -133,7 +133,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
-            "metadataCheckedAt": "2026-11-14T11:41:40.148Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "e8676a7f1b29583befcf8564",
@@ -146,7 +146,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
-            "metadataCheckedAt": "2026-11-14T11:41:40.148Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "4c5fe21a845f16e2b61dd4f4",
@@ -159,7 +159,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
-            "metadataCheckedAt": "2026-11-14T11:41:40.148Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "d797396d66e0e8d70544cd02",
@@ -372,33 +372,33 @@
         ],
         "sources": [
           {
-            "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "status": "stale",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
             "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=baseball",
-            "reason": null,
+            "reason": "timeout",
             "recordCount": 26
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-baseball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/baseball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -407,7 +407,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -416,7 +416,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -425,7 +425,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -434,7 +434,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -443,7 +443,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -462,19 +462,45 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "82fbe7a14ccad6b39c492926",
+            "title": "Info For UConn MBB Coaches vs. Cancer Game on 1/23",
+            "url": "https://www.uconnhuskies.com/news/2026/12/29/mens-basketball-info-for-uconn-mbb-coaches-vs-cancer-game-on-1-23",
+            "publishedAt": "2026-12-29T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://www.uconnhuskies.com/images/2026/12/29/CvC_we.png",
+            "imageAlt": "CvC web",
+            "author": null,
+            "publisher": "University of Connecticut Athletics",
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
+          },
+          {
+            "id": "7930fbe490dfb9a165aea6e4",
+            "title": "No. 21 UConn Heads To Butler On New Year's Eve",
+            "url": "https://www.uconnhuskies.com/news/2026/12/29/mens-basketball-no-21-uconn-heads-to-butler-on-new-years-eve",
+            "publishedAt": "2026-12-29T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fuconnhuskies.com%2Fimages%2F2026%2F12%2F29%2FBray_Jah_Hype.jpg&width=540&height=304&type=webp",
+            "imageAlt": "Braylon and Na&#39;jai",
+            "author": null,
+            "publisher": "University of Connecticut Athletics",
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
+          },
           {
             "id": "7863b28706826075012828b0",
             "title": "Landrew Earns Fourth FOTW Nod, Hines on Honor Roll",
             "url": "https://www.uconnhuskies.com/news/2026/12/28/mens-basketball-landrew-earns-fourth-fotw-nod-hines-on-honor-roll",
             "publishedAt": "2026-12-28T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fuconnhuskies.com%2Fimages%2F2026%2F12%2F28%2F20261223MBBvGU027.jpg&width=540&height=304&type=webp",
+            "imageUrl": "https://www.uconnhuskies.com/images/2026/12/28/20261223MBBvGU027.jpg",
             "imageAlt": "Landrew huddle",
             "author": null,
             "publisher": "University of Connecticut Athletics",
@@ -615,7 +641,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "65272a32cf85400ff406ca13",
@@ -627,7 +654,8 @@
             "imageAlt": "Colb flex",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "f0c6b620dbe5dffdf620ebff",
@@ -639,7 +667,8 @@
             "imageAlt": "Colben shootinjg",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "a3d9f0d04a8be74b6f192233",
@@ -1804,40 +1833,40 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mbball",
             "reason": null,
-            "recordCount": 77
+            "recordCount": 79
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 12
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-basketball/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 15
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 2
@@ -1846,7 +1875,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1855,7 +1884,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1864,7 +1893,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1873,7 +1902,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1882,7 +1911,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1901,8 +1930,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
         "season": null,
         "reason": null,
@@ -1982,7 +2011,8 @@
             "imageAlt": "UConn Signing Day",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "0a48951b448f528dffdcefcf",
@@ -1994,7 +2024,8 @@
             "imageAlt": "UConn Football",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "0d3e47169a922efeab967143",
@@ -2006,7 +2037,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "7c602c2f01460cba2b4b5e92",
@@ -2018,7 +2050,8 @@
             "imageAlt": "UConn Football",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "873174b1e28b85276990daa3",
@@ -2030,7 +2063,8 @@
             "imageAlt": "Jason Candle Press Conference Thumbnail",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "2217eac1080f808887f22c7b",
@@ -2829,48 +2863,48 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=football",
             "reason": null,
             "recordCount": 65
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 5
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-football/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 2
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/football/fbs/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/football/fcs/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2879,7 +2913,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2888,7 +2922,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2897,7 +2931,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2906,7 +2940,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2915,7 +2949,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2934,8 +2968,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
         "season": null,
         "reason": null,
@@ -3027,7 +3061,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "5824b04cb1647ed514b61b40",
@@ -3039,7 +3074,8 @@
             "imageAlt": "HARTFORD, CONNECTICUT - DECEMBER 12, 2026 - UConn Huskies against the University of Tennessee Lady Vols at PeoplesBank Arena in Hartford, Connecticut. Photo by Sofia DiGrande",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "2d3bd874a980d2e86889e634",
@@ -3063,7 +3099,8 @@
             "imageAlt": "HARTFORD, CONNECTICUT - DECEMBER 12, 2026 - UConn Huskies against the University of Tennessee Lady Vols at PeoplesBank Arena in Hartford, Connecticut. Photo by Sofia DiGrande",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "3cbb023807465a39c4248650",
@@ -3075,7 +3112,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "dbf93242191c9b75d3a867cb",
@@ -3087,7 +3125,8 @@
             "imageAlt": "STORRS, CONNECTICUT - November 08 - KK Arnold #2, Sarah Strong #21 in the game against the Iowa Hawkeyes at M&amp;T Bank Center at Harry A. Gampel Pavilion on November 08 in Storrs, Connecticut. Photo by Simon Asher",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "5fd5c82fa7bd413f86d0f674",
@@ -4233,32 +4272,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wbball",
             "reason": null,
             "recordCount": 84
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 12
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 6
@@ -4267,7 +4306,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4276,7 +4315,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4285,7 +4324,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4294,7 +4333,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4303,7 +4342,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4321,12 +4360,12 @@
         "name": "BIG EAST Conference"
       },
       "news": {
-        "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey",
         "season": null,
-        "reason": null,
+        "reason": "one-or-more-news-sources-degraded",
         "records": [
           {
             "id": "edd8fd9e3cd87f4df1dce898",
@@ -4390,7 +4429,8 @@
             "imageAlt": "Field Hockey vs. Fairfield",
             "author": null,
             "publisher": "University of Connecticut Athletics",
-            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey"
+            "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey",
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "a3336b24aff02b8cbd580e53",
@@ -4403,7 +4443,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey",
-            "metadataCheckedAt": "2026-11-15T21:10:44.887Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "dd440a9dbf77b8fdf23d5c09",
@@ -4416,7 +4456,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey",
-            "metadataCheckedAt": "2026-11-14T00:59:50.940Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "2875e4c5dad7cf463aab4664",
@@ -4429,7 +4469,7 @@
             "author": null,
             "publisher": "University of Connecticut Athletics",
             "discoverySourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey",
-            "metadataCheckedAt": "2026-11-13T01:16:58.029Z"
+            "metadataCheckedAt": "2026-12-30T01:29:19.061Z"
           },
           {
             "id": "6ef0cc287d7c97b9f6d82f9d",
@@ -5006,25 +5046,25 @@
         ],
         "sources": [
           {
-            "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "status": "stale",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
             "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=fhockey",
-            "reason": null,
+            "reason": "timeout",
             "recordCount": 52
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/fieldhockey/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5033,7 +5073,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5042,7 +5082,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5051,7 +5091,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5060,7 +5100,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5069,7 +5109,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5088,8 +5128,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mgolf",
         "season": null,
         "reason": null,
@@ -5591,24 +5631,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mgolf",
             "reason": null,
             "recordCount": 38
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5617,7 +5657,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5626,7 +5666,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5635,7 +5675,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5644,7 +5684,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5653,7 +5693,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5672,8 +5712,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mhockey",
         "season": null,
         "reason": null,
@@ -6457,32 +6497,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mhockey",
             "reason": null,
             "recordCount": 51
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/icehockey-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -6491,7 +6531,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6500,7 +6540,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6509,7 +6549,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6518,7 +6558,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6527,7 +6567,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6546,8 +6586,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=msoc",
         "season": null,
         "reason": null,
@@ -7202,32 +7242,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=msoc",
             "reason": null,
             "recordCount": 50
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.m.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -7236,7 +7276,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7245,7 +7285,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7254,7 +7294,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7263,7 +7303,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7272,7 +7312,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7291,8 +7331,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mtrack",
         "season": null,
         "reason": null,
@@ -7726,24 +7766,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mtrack",
             "reason": null,
             "recordCount": 33
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -7752,7 +7792,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7761,7 +7801,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7770,7 +7810,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7779,7 +7819,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7788,7 +7828,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7807,8 +7847,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mtrack",
         "season": null,
         "reason": null,
@@ -8242,24 +8282,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=mtrack",
             "reason": null,
             "recordCount": 33
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -8268,7 +8308,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8277,7 +8317,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8286,7 +8326,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8295,7 +8335,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8304,7 +8344,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8323,8 +8363,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=softball",
         "season": null,
         "reason": null,
@@ -8683,32 +8723,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=softball",
             "reason": null,
             "recordCount": 27
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-softball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/softball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -8717,7 +8757,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8726,7 +8766,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8735,7 +8775,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8744,7 +8784,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8753,7 +8793,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8772,8 +8812,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wcross",
         "season": null,
         "reason": null,
@@ -9300,24 +9340,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wcross",
             "reason": null,
             "recordCount": 40
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -9326,7 +9366,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9335,7 +9375,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9344,7 +9384,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9353,7 +9393,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9362,7 +9402,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9381,8 +9421,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=whockey",
         "season": null,
         "reason": null,
@@ -10300,32 +10340,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=whockey",
             "reason": null,
             "recordCount": 55
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/womens-college-hockey/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 17
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/icehockey-women/nc/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -10334,7 +10374,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10343,7 +10383,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10352,7 +10392,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10361,7 +10401,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10370,7 +10410,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10389,8 +10429,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wlax",
         "season": null,
         "reason": null,
@@ -10775,24 +10815,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wlax",
             "reason": null,
             "recordCount": 29
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/lacrosse-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -10801,7 +10841,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10810,7 +10850,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10819,7 +10859,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10828,7 +10868,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10837,7 +10877,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10856,8 +10896,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wrow",
         "season": null,
         "reason": null,
@@ -11282,24 +11322,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wrow",
             "reason": null,
             "recordCount": 32
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/rowing/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -11308,7 +11348,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -11317,7 +11357,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -11326,7 +11366,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -11335,7 +11375,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -11344,7 +11384,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -11363,8 +11403,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wsoc",
         "season": null,
         "reason": null,
@@ -11983,32 +12023,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wsoc",
             "reason": null,
             "recordCount": 47
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -12017,7 +12057,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12026,7 +12066,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12035,7 +12075,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12044,7 +12084,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12053,7 +12093,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12071,12 +12111,12 @@
         "name": "BIG EAST Conference"
       },
       "news": {
-        "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": "2026-12-29T10:50:50.890Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wswim",
         "season": null,
-        "reason": null,
+        "reason": "one-or-more-news-sources-degraded",
         "records": [
           {
             "id": "4b2a1f23eb33dea1a12d5530",
@@ -12531,25 +12571,25 @@
         ],
         "sources": [
           {
-            "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+            "status": "stale",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
             "lastSuccessAt": "2026-12-29T10:50:50.890Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wswim",
-            "reason": null,
+            "reason": "timeout",
             "recordCount": 35
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/swimming-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -12558,7 +12598,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12567,7 +12607,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12576,7 +12616,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12585,7 +12625,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12594,7 +12634,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12613,8 +12653,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wten",
         "season": null,
         "reason": null,
@@ -13048,24 +13088,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wten",
             "reason": null,
             "recordCount": 33
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -13074,7 +13114,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13083,7 +13123,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13092,7 +13132,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13101,7 +13141,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13110,7 +13150,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13129,8 +13169,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wtrack",
         "season": null,
         "reason": null,
@@ -13308,24 +13348,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wtrack",
             "reason": null,
             "recordCount": 13
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -13334,7 +13374,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13343,7 +13383,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13352,7 +13392,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13361,7 +13401,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13370,7 +13410,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13389,8 +13429,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wtrack",
         "season": null,
         "reason": null,
@@ -13568,24 +13608,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wtrack",
             "reason": null,
             "recordCount": 13
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -13594,7 +13634,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13603,7 +13643,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13612,7 +13652,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13621,7 +13661,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13630,7 +13670,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13649,8 +13689,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-        "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+        "lastSuccessAt": "2026-12-30T01:29:19.061Z",
         "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wvball",
         "season": null,
         "reason": null,
@@ -14505,24 +14545,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.uconnhuskies.com/index.aspx?path=wvball",
             "reason": null,
             "recordCount": 66
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-29T10:50:50.890Z",
-            "lastSuccessAt": "2026-12-29T10:50:50.890Z",
+            "lastAttemptAt": "2026-12-30T01:29:19.061Z",
+            "lastSuccessAt": "2026-12-30T01:29:19.061Z",
             "sourceUrl": "https://www.ncaa.com/news/volleyball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -14531,7 +14571,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14540,7 +14580,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14549,7 +14589,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14558,7 +14598,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14567,7 +14607,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-29T10:50:50.890Z",
+        "lastAttemptAt": "2026-12-30T01:29:19.061Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
