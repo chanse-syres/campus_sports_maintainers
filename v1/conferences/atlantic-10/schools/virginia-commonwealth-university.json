@@ -12,7 +12,7 @@
     "athleticsUrl": "https://www.vcuathletics.com/",
     "membershipSourceUrl": "https://web3.ncaa.org/directory/orgDetail?id=740"
   },
-  "generatedAt": "2026-12-30T01:23:50.725Z",
+  "generatedAt": "2026-12-30T12:00:12.319Z",
   "sports": {
     "baseball": {
       "sponsored": true,
@@ -24,12 +24,12 @@
         "name": "Atlantic 10 Conference"
       },
       "news": {
-        "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": "2026-12-30T01:23:50.725Z",
         "sourceUrl": "https://vcuathletics.com/sports/baseball/archives",
         "season": null,
-        "reason": null,
+        "reason": "one-or-more-news-sources-degraded",
         "records": [
           {
             "id": "a73f2914212ffeae556cd4a1",
@@ -171,7 +171,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "03c313224fa2c16e706743a7",
@@ -183,7 +184,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "5fa18298a08e07a037770049",
@@ -195,7 +197,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "712a9b8865894de5a69f3476",
@@ -207,7 +210,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "044ddbe8552d0a4e23969608",
@@ -219,7 +223,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/baseball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "04edc1188e5545f37a4636c8",
@@ -1377,33 +1382,33 @@
         ],
         "sources": [
           {
-            "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+            "status": "stale",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
             "lastSuccessAt": "2026-12-30T01:23:50.725Z",
             "sourceUrl": "https://vcuathletics.com/sports/baseball/archives",
-            "reason": null,
+            "reason": "timeout",
             "recordCount": 105
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-baseball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/baseball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1412,7 +1417,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1421,7 +1426,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1430,7 +1435,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1439,7 +1444,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1448,7 +1453,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1467,8 +1472,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
         "season": null,
         "reason": null,
@@ -1613,7 +1618,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "2b2ecf07308648c2f3c12705",
@@ -1625,7 +1631,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "1b55e3081aa939d78c441a9f",
@@ -1637,7 +1644,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "4df2bafdf13797fe7534adbf",
@@ -1649,7 +1657,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "6aeaddbb74cb9fe338e9690d",
@@ -1661,7 +1670,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "850396746f1940a8b63fc854",
@@ -3105,40 +3115,40 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-basketball/archives",
             "reason": null,
             "recordCount": 126
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 1
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-basketball/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3147,7 +3157,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3156,7 +3166,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3165,7 +3175,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3174,7 +3184,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3183,7 +3193,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3202,8 +3212,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
         "season": null,
         "reason": null,
@@ -3348,7 +3358,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "778af176b13130d54dcdf92a",
@@ -3360,7 +3371,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "b0c17e0aa5323e4c95314d75",
@@ -3372,7 +3384,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "f0b497f68d3b4440ade9bf46",
@@ -3384,7 +3397,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "5e5c478ac82ad59c88096f4c",
@@ -3408,7 +3422,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "262b0c02be2191fbb867d1c0",
@@ -4698,32 +4713,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-basketball/archives",
             "reason": null,
             "recordCount": 115
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 1
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4732,7 +4747,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4741,7 +4756,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4750,7 +4765,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4759,7 +4774,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4768,7 +4783,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4787,8 +4802,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
         "season": null,
         "reason": null,
@@ -4933,7 +4948,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "0c535388e7a523c2b7ad57c1",
@@ -4945,7 +4961,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "dfa4e1d5a8feb5ca72be0659",
@@ -4957,7 +4974,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "96148b399938cc69e6cfc90c",
@@ -4969,7 +4987,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "6973d0f632c1dc753814e909",
@@ -4981,7 +5000,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "4a37cebc45f851dd1a6d78e6",
@@ -6322,24 +6342,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/field-hockey/archives",
             "reason": null,
             "recordCount": 119
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/fieldhockey/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -6348,7 +6368,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6357,7 +6377,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6366,7 +6386,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6375,7 +6395,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6384,7 +6404,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6403,8 +6423,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives",
         "season": null,
         "reason": null,
@@ -6523,7 +6543,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "f2eceec263c5e71a311c3891",
@@ -6535,7 +6556,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "4716cd9a5b11f0501c8a2752",
@@ -6547,7 +6569,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "d94cdc9397a9558b164594f0",
@@ -6559,7 +6582,8 @@
             "imageAlt": null,
             "author": null,
             "publisher": "Virginia Commonwealth University Athletics",
-            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives"
+            "discoverySourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives",
+            "metadataCheckedAt": "2026-12-30T12:00:12.319Z"
           },
           {
             "id": "712c21a645c900abd624d547",
@@ -7692,24 +7716,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-cross-country/archives",
             "reason": null,
             "recordCount": 100
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -7718,7 +7742,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7727,7 +7751,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7736,7 +7760,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7745,7 +7769,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7754,7 +7778,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7773,8 +7797,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-golf/archives",
         "season": null,
         "reason": null,
@@ -9103,24 +9127,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-golf/archives",
             "reason": null,
             "recordCount": 104
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -9129,7 +9153,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9138,7 +9162,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9147,7 +9171,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9156,7 +9180,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9165,7 +9189,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9184,8 +9208,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-soccer/archives",
         "season": null,
         "reason": null,
@@ -10631,32 +10655,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-soccer/archives",
             "reason": null,
             "recordCount": 113
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.m.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -10665,7 +10689,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10674,7 +10698,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10683,7 +10707,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10692,7 +10716,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10701,7 +10725,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10720,8 +10744,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-tennis/archives",
         "season": null,
         "reason": null,
@@ -12050,24 +12074,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-tennis/archives",
             "reason": null,
             "recordCount": 104
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -12076,7 +12100,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12085,7 +12109,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12094,7 +12118,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12103,7 +12127,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12112,7 +12136,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -12131,8 +12155,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-track-and-field/archives",
         "season": null,
         "reason": null,
@@ -13347,24 +13371,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-track-and-field/archives",
             "reason": null,
             "recordCount": 95
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -13373,7 +13397,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13382,7 +13406,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13391,7 +13415,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13400,7 +13424,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13409,7 +13433,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -13428,8 +13452,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/mens-track-and-field/archives",
         "season": null,
         "reason": null,
@@ -14644,24 +14668,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/mens-track-and-field/archives",
             "reason": null,
             "recordCount": 95
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -14670,7 +14694,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14679,7 +14703,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14688,7 +14712,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14697,7 +14721,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14706,7 +14730,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -14725,8 +14749,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-cross-country/archives",
         "season": null,
         "reason": null,
@@ -15978,24 +16002,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-cross-country/archives",
             "reason": null,
             "recordCount": 98
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -16004,7 +16028,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -16013,7 +16037,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -16022,7 +16046,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -16031,7 +16055,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -16040,7 +16064,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -16059,8 +16083,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-lacrosse/archives",
         "season": null,
         "reason": null,
@@ -17363,24 +17387,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-lacrosse/archives",
             "reason": null,
             "recordCount": 102
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/lacrosse-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -17389,7 +17413,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -17398,7 +17422,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -17407,7 +17431,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -17416,7 +17440,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -17425,7 +17449,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -17444,8 +17468,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-soccer/archives",
         "season": null,
         "reason": null,
@@ -18892,32 +18916,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-soccer/archives",
             "reason": null,
             "recordCount": 113
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -18926,7 +18950,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -18935,7 +18959,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -18944,7 +18968,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -18953,7 +18977,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -18962,7 +18986,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -18981,8 +19005,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-tennis/archives",
         "season": null,
         "reason": null,
@@ -20311,24 +20335,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-tennis/archives",
             "reason": null,
             "recordCount": 104
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -20337,7 +20361,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -20346,7 +20370,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -20355,7 +20379,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -20364,7 +20388,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -20373,7 +20397,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -20392,8 +20416,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-track-and-field/archives",
         "season": null,
         "reason": null,
@@ -21508,24 +21532,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-track-and-field/archives",
             "reason": null,
             "recordCount": 87
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -21534,7 +21558,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -21543,7 +21567,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -21552,7 +21576,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -21561,7 +21585,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -21570,7 +21594,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -21589,8 +21613,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-track-and-field/archives",
         "season": null,
         "reason": null,
@@ -22705,24 +22729,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-track-and-field/archives",
             "reason": null,
             "recordCount": 87
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -22731,7 +22755,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -22740,7 +22764,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -22749,7 +22773,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -22758,7 +22782,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -22767,7 +22791,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -22786,8 +22810,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-        "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+        "lastSuccessAt": "2026-12-30T12:00:12.319Z",
         "sourceUrl": "https://vcuathletics.com/sports/womens-volleyball/archives",
         "season": null,
         "reason": null,
@@ -24350,24 +24374,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://vcuathletics.com/sports/womens-volleyball/archives",
             "reason": null,
             "recordCount": 122
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-30T01:23:50.725Z",
-            "lastSuccessAt": "2026-12-30T01:23:50.725Z",
+            "lastAttemptAt": "2026-12-30T12:00:12.319Z",
+            "lastSuccessAt": "2026-12-30T12:00:12.319Z",
             "sourceUrl": "https://www.ncaa.com/news/volleyball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -24376,7 +24400,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -24385,7 +24409,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -24394,7 +24418,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -24403,7 +24427,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -24412,7 +24436,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-30T01:23:50.725Z",
+        "lastAttemptAt": "2026-12-30T12:00:12.319Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
