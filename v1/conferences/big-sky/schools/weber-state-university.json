@@ -12,7 +12,7 @@
     "athleticsUrl": "https://www.weberstatesports.com/",
     "membershipSourceUrl": "https://web3.ncaa.org/directory/orgDetail?id=758"
   },
-  "generatedAt": "2026-12-31T22:03:02.788Z",
+  "generatedAt": "2027-01-01T07:20:49.270Z",
   "sports": {
     "basketball": {
       "sponsored": true,
@@ -25,20 +25,44 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/mens-basketball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "7e01daa3d85012506f713e16",
+            "title": "‘Cats drop Big Sky home opener to NAU",
+            "url": "https://www.weberstatesports.com/news/2026/12/31/mens-basketball-cats-drop-big-sky-home-opener-to-nau",
+            "publishedAt": "2027-01-01T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://weberstatesports.com/images/2026/12/31/Warlick.jpg",
+            "imageAlt": null,
+            "author": "Paul Grua - Weber State Athletic Communications",
+            "publisher": "Weber State University Athletics",
+            "discoverySourceUrl": "https://www.weberstatesports.com/sports/mens-basketball"
+          },
+          {
+            "id": "75d3a6250aa2208824664a06",
+            "title": "Northern Arizona Lumberjacks vs. Weber State Wildcats: Game Highlights",
+            "url": "https://www.espn.com/video/clip/_/id/50932954/game-highlights",
+            "publishedAt": "2026-12-31T23:07:28.000Z",
+            "publishedAtPrecision": "instant",
+            "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/e3bedb63-73a0-437b-ac05-102c4ec7ea0f/e3bedb63-73a0-437b-ac05-102c4ec7ea0f.jpg",
+            "imageAlt": null,
+            "author": null,
+            "publisher": "ESPN",
+            "discoverySourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100"
+          },
           {
             "id": "5156e0bc07a78659cb6e5d8e",
             "title": "'Cats return to Big Sky play and host NAU on New Year's Eve",
             "url": "https://www.weberstatesports.com/news/2026/12/29/mens-basketball-cats-return-to-big-sky-play-and-host-nau-on-new-years-eve",
             "publishedAt": "2026-12-29T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://weberstatesports.com/images/2026/12/29/1K7A0223.jpg",
-            "imageAlt": null,
+            "imageUrl": "https://www.weberstatesports.com/images/2026/12/29/1K7A0223.jpg",
+            "imageAlt": "Chamberlain Burgess 2026 vs. Lincoln",
             "author": "Paul Grua - Weber State Athletic Communications",
             "publisher": "Weber State University Athletics",
             "discoverySourceUrl": "https://www.weberstatesports.com/sports/mens-basketball"
@@ -562,40 +586,40 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/mens-basketball",
             "reason": null,
-            "recordCount": 41
+            "recordCount": 42
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
-            "recordCount": 2
+            "recordCount": 3
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-basketball/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -604,7 +628,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -613,7 +637,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -622,7 +646,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -631,7 +655,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -640,7 +664,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -659,8 +683,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/football",
         "season": null,
         "reason": null,
@@ -1298,48 +1322,48 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/football",
             "reason": null,
             "recordCount": 52
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-football/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/football/fbs/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/football/fcs/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1348,7 +1372,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1357,7 +1381,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1366,7 +1390,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1375,7 +1399,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1384,7 +1408,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1403,20 +1427,44 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/womens-basketball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "5d9a3b877ad8c71997f2eaf3",
+            "title": "Weber State Wildcats vs. Northern Arizona Lumberjacks: Game Highlights",
+            "url": "https://www.espn.com/video/clip/_/id/50932526/game-highlights",
+            "publishedAt": "2026-12-31T22:08:38.000Z",
+            "publishedAtPrecision": "instant",
+            "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/a6e3ea04-bb54-4f24-871a-93ca0629f485/a6e3ea04-bb54-4f24-871a-93ca0629f485.jpg",
+            "imageAlt": null,
+            "author": null,
+            "publisher": "ESPN",
+            "discoverySourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100"
+          },
+          {
+            "id": "0d2e0c81e336671ebdda535b",
+            "title": "Wildcats Snap 17-Game Losing Streak to NAU on New Year's Eve",
+            "url": "https://www.weberstatesports.com/news/2026/12/31/womens-basketball-wildcats-snap-17-game-losing-streak-to-nau-on-new-years-eve",
+            "publishedAt": "2026-12-31T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://weberstatesports.com/images/2026/12/31/744A7207.jpg",
+            "imageAlt": null,
+            "author": "Emma Hicken - Athletic Communications",
+            "publisher": "Weber State University Athletics",
+            "discoverySourceUrl": "https://www.weberstatesports.com/sports/womens-basketball"
+          },
           {
             "id": "877b51504dedc50addefe292",
             "title": "Wildcats Head to Flagstaff for a New Year’s Eve Showdown",
             "url": "https://www.weberstatesports.com/news/2026/12/30/womens-basketball-wildcats-head-to-flagstaff-for-a-new-years-eve-showdown",
             "publishedAt": "2026-12-30T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://weberstatesports.com/images/2026/12/30/DSC05242.jpg",
-            "imageAlt": null,
+            "imageUrl": "https://www.weberstatesports.com/images/2026/12/30/DSC05242.jpg",
+            "imageAlt": "Sydney White at BYU",
             "author": "Emma Hicken - Athletic Communications",
             "publisher": "Weber State University Athletics",
             "discoverySourceUrl": "https://www.weberstatesports.com/sports/womens-basketball"
@@ -1845,32 +1893,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/womens-basketball",
             "reason": null,
-            "recordCount": 33
+            "recordCount": 34
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
-            "recordCount": 2
+            "recordCount": 3
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1879,7 +1927,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1888,7 +1936,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1897,7 +1945,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1906,7 +1954,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1915,7 +1963,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1934,8 +1982,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/mens-cross-country",
         "season": null,
         "reason": null,
@@ -2181,24 +2229,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/mens-cross-country",
             "reason": null,
             "recordCount": 19
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2207,7 +2255,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2216,7 +2264,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2225,7 +2273,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2234,7 +2282,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2243,7 +2291,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2262,8 +2310,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/mens-golf",
         "season": null,
         "reason": null,
@@ -2506,24 +2554,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/mens-golf",
             "reason": null,
             "recordCount": 18
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2532,7 +2580,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2541,7 +2589,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2550,7 +2598,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2559,7 +2607,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2568,7 +2616,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2587,8 +2635,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/mens-tennis",
         "season": null,
         "reason": null,
@@ -2718,24 +2766,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/mens-tennis",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2744,7 +2792,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2753,7 +2801,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2762,7 +2810,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2771,7 +2819,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2780,7 +2828,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2799,8 +2847,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/mens-track-and-field",
         "season": null,
         "reason": null,
@@ -2931,24 +2979,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/mens-track-and-field",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2957,7 +3005,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2966,7 +3014,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2975,7 +3023,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2984,7 +3032,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2993,7 +3041,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3012,8 +3060,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/mens-track-and-field",
         "season": null,
         "reason": null,
@@ -3144,24 +3192,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/mens-track-and-field",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3170,7 +3218,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3179,7 +3227,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3188,7 +3236,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3197,7 +3245,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3206,7 +3254,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3225,8 +3273,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/softball",
         "season": null,
         "reason": null,
@@ -3363,32 +3411,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/softball",
             "reason": null,
             "recordCount": 10
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-softball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/softball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3397,7 +3445,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3406,7 +3454,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3415,7 +3463,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3424,7 +3472,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3433,7 +3481,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3452,8 +3500,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/womens-cross-country",
         "season": null,
         "reason": null,
@@ -3676,24 +3724,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/womens-cross-country",
             "reason": null,
             "recordCount": 17
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3702,7 +3750,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3711,7 +3759,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3720,7 +3768,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3729,7 +3777,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3738,7 +3786,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3757,8 +3805,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/womens-golf",
         "season": null,
         "reason": null,
@@ -3988,24 +4036,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/womens-golf",
             "reason": null,
             "recordCount": 17
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4014,7 +4062,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4023,7 +4071,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4032,7 +4080,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4041,7 +4089,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4050,7 +4098,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4069,8 +4117,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/womens-soccer",
         "season": null,
         "reason": null,
@@ -4550,32 +4598,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/womens-soccer",
             "reason": null,
             "recordCount": 39
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4584,7 +4632,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4593,7 +4641,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4602,7 +4650,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4611,7 +4659,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4620,7 +4668,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4639,8 +4687,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/womens-tennis",
         "season": null,
         "reason": null,
@@ -4757,24 +4805,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/womens-tennis",
             "reason": null,
             "recordCount": 9
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4783,7 +4831,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4792,7 +4840,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4801,7 +4849,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4810,7 +4858,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4819,7 +4867,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4838,8 +4886,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/track-and-field",
         "season": null,
         "reason": null,
@@ -4946,24 +4994,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/track-and-field",
             "reason": null,
             "recordCount": 8
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4972,7 +5020,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4981,7 +5029,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4990,7 +5038,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4999,7 +5047,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5008,7 +5056,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5027,8 +5075,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/track-and-field",
         "season": null,
         "reason": null,
@@ -5135,24 +5183,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/track-and-field",
             "reason": null,
             "recordCount": 8
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5161,7 +5209,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5170,7 +5218,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5179,7 +5227,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5188,7 +5236,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5197,7 +5245,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5216,8 +5264,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.weberstatesports.com/sports/womens-volleyball",
         "season": null,
         "reason": null,
@@ -5817,24 +5865,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.weberstatesports.com/sports/womens-volleyball",
             "reason": null,
             "recordCount": 49
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/volleyball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5843,7 +5891,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5852,7 +5900,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5861,7 +5909,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5870,7 +5918,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5879,7 +5927,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,

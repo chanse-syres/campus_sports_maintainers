@@ -12,7 +12,7 @@
     "athleticsUrl": "https://www.gogriz.com/",
     "membershipSourceUrl": "https://web3.ncaa.org/directory/orgDetail?id=441"
   },
-  "generatedAt": "2026-12-31T22:03:02.788Z",
+  "generatedAt": "2027-01-01T07:20:49.270Z",
   "sports": {
     "basketball": {
       "sponsored": true,
@@ -25,20 +25,44 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=mbball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "5809fe79949fcfc23d262a5c",
+            "title": "Northern Colorado Bears vs. Montana Grizzlies: Game Highlights",
+            "url": "https://www.espn.com/video/clip/_/id/50933844/game-highlights",
+            "publishedAt": "2027-01-01T01:09:22.000Z",
+            "publishedAtPrecision": "instant",
+            "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/75c31be4-8b21-4c8b-aa06-fd5a5302cdf3/75c31be4-8b21-4c8b-aa06-fd5a5302cdf3.jpg",
+            "imageAlt": null,
+            "author": null,
+            "publisher": "ESPN",
+            "discoverySourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100"
+          },
+          {
+            "id": "b8832a42962e55154ad39eea",
+            "title": "Aguino's career night leads Griz past Bears",
+            "url": "https://www.gogriz.com/news/2026/12/31/mens-basketball-aguinos-career-night-leads-griz-past-bears",
+            "publishedAt": "2027-01-01T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://gogriz.com/images/2026/12/31/20261231_MBB_vs_Northern_Colorado_1585_3958_rb.jpg.JPG",
+            "imageAlt": null,
+            "author": "Montana Sports Information",
+            "publisher": "University of Montana Athletics",
+            "discoverySourceUrl": "https://www.gogriz.com/index.aspx?path=mbball"
+          },
           {
             "id": "9b3b3204bcb1f367a3c53617",
             "title": "Griz host Bears to resume Big Sky play",
             "url": "https://www.gogriz.com/news/2026/12/30/mens-basketball-griz-host-bears-to-resume-big-sky-play",
             "publishedAt": "2026-12-30T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://gogriz.com/images/2026/12/30/20261221_Bball2113_kg.JPG",
-            "imageAlt": null,
+            "imageUrl": "https://www.gogriz.com/images/2026/12/30/20261221_Bball2113_kg.JPG",
+            "imageAlt": "Connor Dick",
             "author": "Montana Sports Information",
             "publisher": "University of Montana Athletics",
             "discoverySourceUrl": "https://www.gogriz.com/index.aspx?path=mbball"
@@ -387,40 +411,40 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=mbball",
             "reason": null,
-            "recordCount": 28
+            "recordCount": 29
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
-            "recordCount": 1
+            "recordCount": 2
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-basketball/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -429,7 +453,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -438,7 +462,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -447,7 +471,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -456,7 +480,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -465,7 +489,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -484,8 +508,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=football",
         "season": null,
         "reason": null,
@@ -1099,48 +1123,48 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=football",
             "reason": null,
             "recordCount": 50
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-football/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/football/fbs/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/football/fcs/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1149,7 +1173,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1158,7 +1182,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1167,7 +1191,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1176,7 +1200,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1185,7 +1209,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1204,12 +1228,36 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=wbball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "30ac82c626761b9efb5ff9a1",
+            "title": "Offense struggles in 64-48 road loss",
+            "url": "https://www.gogriz.com/news/2026/12/31/womens-basketball-offense-struggles-in-64-48-road-loss",
+            "publishedAt": "2027-01-01T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://gogriz.com/images/2026/12/31/IMG_6917_web.jpg",
+            "imageAlt": null,
+            "author": "Montana Sports Information",
+            "publisher": "University of Montana Athletics",
+            "discoverySourceUrl": "https://www.gogriz.com/index.aspx?path=wbball"
+          },
+          {
+            "id": "5680c5186188d39b92997b99",
+            "title": "Montana Lady Griz vs. Northern Colorado Bears: Game Highlights",
+            "url": "https://www.espn.com/video/clip/_/id/50932917/game-highlights",
+            "publishedAt": "2026-12-31T23:03:08.000Z",
+            "publishedAtPrecision": "instant",
+            "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/db5d4126-b5f2-43ae-b6df-96d7e6fcbec6/db5d4126-b5f2-43ae-b6df-96d7e6fcbec6.jpg",
+            "imageAlt": null,
+            "author": null,
+            "publisher": "ESPN",
+            "discoverySourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100"
+          },
           {
             "id": "57f90e56013fe0d14ecb48ce",
             "title": "Lady Griz resume Big Sky schedule on the road",
@@ -1662,32 +1710,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=wbball",
             "reason": null,
-            "recordCount": 35
+            "recordCount": 36
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
-            "recordCount": 2
+            "recordCount": 3
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1696,7 +1744,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1705,7 +1753,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1714,7 +1762,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1723,7 +1771,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1732,7 +1780,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1751,8 +1799,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=mcross",
         "season": null,
         "reason": null,
@@ -1978,24 +2026,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=mcross",
             "reason": null,
             "recordCount": 18
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2004,7 +2052,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2013,7 +2061,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2022,7 +2070,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2031,7 +2079,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2040,7 +2088,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2059,8 +2107,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=mten",
         "season": null,
         "reason": null,
@@ -2217,24 +2265,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=mten",
             "reason": null,
             "recordCount": 12
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2243,7 +2291,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2252,7 +2300,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2261,7 +2309,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2270,7 +2318,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2279,7 +2327,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2298,8 +2346,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=mtrack",
         "season": null,
         "reason": null,
@@ -2479,24 +2527,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=mtrack",
             "reason": null,
             "recordCount": 14
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2505,7 +2553,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2514,7 +2562,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2523,7 +2571,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2532,7 +2580,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2541,7 +2589,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2560,8 +2608,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=mtrack",
         "season": null,
         "reason": null,
@@ -2741,24 +2789,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=mtrack",
             "reason": null,
             "recordCount": 14
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2767,7 +2815,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2776,7 +2824,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2785,7 +2833,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2794,7 +2842,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2803,7 +2851,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2822,8 +2870,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=softball",
         "season": null,
         "reason": null,
@@ -3003,32 +3051,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=softball",
             "reason": null,
             "recordCount": 14
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-softball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/softball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3037,7 +3085,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3046,7 +3094,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3055,7 +3103,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3064,7 +3112,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3073,7 +3121,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3092,8 +3140,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=wcross",
         "season": null,
         "reason": null,
@@ -3193,24 +3241,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=wcross",
             "reason": null,
             "recordCount": 7
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3219,7 +3267,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3228,7 +3276,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3237,7 +3285,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3246,7 +3294,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3255,7 +3303,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3274,8 +3322,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=wgolf",
         "season": null,
         "reason": null,
@@ -3491,24 +3539,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=wgolf",
             "reason": null,
             "recordCount": 17
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3517,7 +3565,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3526,7 +3574,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3535,7 +3583,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3544,7 +3592,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3553,7 +3601,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3572,8 +3620,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=wsoc",
         "season": null,
         "reason": null,
@@ -3894,32 +3942,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=wsoc",
             "reason": null,
             "recordCount": 26
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3928,7 +3976,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3937,7 +3985,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3946,7 +3994,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3955,7 +4003,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3964,7 +4012,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3983,8 +4031,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=wten",
         "season": null,
         "reason": null,
@@ -4104,24 +4152,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=wten",
             "reason": null,
             "recordCount": 9
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4130,7 +4178,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4139,7 +4187,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4148,7 +4196,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4157,7 +4205,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4166,7 +4214,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4185,8 +4233,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/sports/womens-track-and-field",
         "season": null,
         "reason": null,
@@ -4207,24 +4255,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/sports/womens-track-and-field",
             "reason": null,
             "recordCount": 1
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4233,7 +4281,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4242,7 +4290,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4251,7 +4299,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4260,7 +4308,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4269,7 +4317,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4288,8 +4336,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/sports/womens-track-and-field",
         "season": null,
         "reason": null,
@@ -4310,24 +4358,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/sports/womens-track-and-field",
             "reason": null,
             "recordCount": 1
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4336,7 +4384,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4345,7 +4393,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4354,7 +4402,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4363,7 +4411,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4372,7 +4420,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4391,8 +4439,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-        "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+        "lastSuccessAt": "2027-01-01T07:20:49.270Z",
         "sourceUrl": "https://www.gogriz.com/index.aspx?path=wvball",
         "season": null,
         "reason": null,
@@ -4882,24 +4930,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.gogriz.com/index.aspx?path=wvball",
             "reason": null,
             "recordCount": 40
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2026-12-31T22:03:02.788Z",
-            "lastSuccessAt": "2026-12-31T22:03:02.788Z",
+            "lastAttemptAt": "2027-01-01T07:20:49.270Z",
+            "lastSuccessAt": "2027-01-01T07:20:49.270Z",
             "sourceUrl": "https://www.ncaa.com/news/volleyball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4908,7 +4956,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4917,7 +4965,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4926,7 +4974,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4935,7 +4983,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4944,7 +4992,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2026-12-31T22:03:02.788Z",
+        "lastAttemptAt": "2027-01-01T07:20:49.270Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
