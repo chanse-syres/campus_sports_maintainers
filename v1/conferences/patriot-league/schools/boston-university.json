@@ -12,7 +12,7 @@
     "athleticsUrl": "https://www.goterriers.com/",
     "membershipSourceUrl": "https://web3.ncaa.org/directory/orgDetail?id=68"
   },
-  "generatedAt": "2027-01-02T01:37:17.780Z",
+  "generatedAt": "2027-01-02T11:56:30.210Z",
   "sports": {
     "basketball": {
       "sponsored": true,
@@ -25,12 +25,25 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-basketball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "c8bda8037f2d9b0e934bfb08",
+            "title": "Men's Basketball Closes Road Stretch at Lehigh on Saturday",
+            "url": "https://www.goterriers.com/news/2027/1/1/mens-basketball-closes-road-stretch-at-lehigh-on-saturday",
+            "publishedAt": "2027-01-02T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgoterriers.com%2Fimages%2F2026%2F12%2F7%2Fhuddle-unh2.jpg&width=640&height=360&type=webp",
+            "imageAlt": "Team huddle vs. UNH",
+            "author": null,
+            "publisher": "Boston University Athletics",
+            "discoverySourceUrl": "https://www.goterriers.com/sports/mens-basketball",
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
+          },
           {
             "id": "0827d57ca520cb99eb337754",
             "title": "Boston University Terriers vs. Loyola (MD) Greyhounds: Game Highlights",
@@ -101,7 +114,7 @@
             "url": "https://www.goterriers.com/news/2026/12/14/mens-basketball-vernon-captures-pl-rookie-of-the-week-selection",
             "publishedAt": "2026-12-14T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgoterriers.com%2Fimages%2F2026%2F12%2F14%2FMBB_Vernon_ROTW.jpg&width=640&height=360&type=webp",
+            "imageUrl": "https://www.goterriers.com/images/2026/12/14/MBB_Vernon_ROTW.jpg",
             "imageAlt": "Photo of BU men&#39;s basketball freshman EJ Vernon shooting a floater at Maine.",
             "author": null,
             "publisher": "Boston University Athletics",
@@ -643,40 +656,40 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-basketball",
             "reason": null,
-            "recordCount": 44
+            "recordCount": 45
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 3
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.cbssports.com/rss/headlines/college-basketball/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -685,7 +698,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -694,7 +707,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -703,7 +716,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -712,7 +725,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -721,7 +734,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -740,12 +753,25 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-basketball",
         "season": null,
         "reason": null,
         "records": [
+          {
+            "id": "a3ab13497d7c59d5daefc317",
+            "title": "Terriers to Close Homestand Against Lehigh on Saturday",
+            "url": "https://www.goterriers.com/news/2027/1/1/womens-basketball-terriers-to-close-home-stand-against-lehigh-on-saturday",
+            "publishedAt": "2027-01-02T00:00:00.000Z",
+            "publishedAtPrecision": "day",
+            "imageUrl": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgoterriers.com%2Fimages%2F2027%2F1%2F1%2F12-30-2026_WBB_LOYOLA_MARYLAND_GAME__5.jpg&width=640&height=360&type=webp",
+            "imageAlt": "Bella McLaughlin passes the ball during a home game",
+            "author": null,
+            "publisher": "Boston University Athletics",
+            "discoverySourceUrl": "https://www.goterriers.com/sports/womens-basketball",
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
+          },
           {
             "id": "9ef8dd23df980e7c8ff4cc86",
             "title": "Loyola Maryland Greyhounds vs. Boston University Terriers: Game Highlights",
@@ -894,8 +920,8 @@
             "url": "https://www.goterriers.com/news/2026/12/5/womens-basketball-falls-90-53-to-unlv-in-first-meeting",
             "publishedAt": "2026-12-05T00:00:00.000Z",
             "publishedAtPrecision": "day",
-            "imageUrl": "https://www.goterriers.com/images/2026/12/5/DSC_3641.jpg",
-            "imageAlt": "Kate Allard hits a layup against UNLV",
+            "imageUrl": "https://goterriers.com/images/2026/12/5/DSC_3641.jpg",
+            "imageAlt": null,
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/womens-basketball",
@@ -1331,32 +1357,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-basketball",
             "reason": null,
-            "recordCount": 41
+            "recordCount": 42
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 4
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/basketball-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -1365,7 +1391,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1374,7 +1400,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1383,7 +1409,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1392,7 +1418,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1401,7 +1427,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -1420,8 +1446,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/field-hockey",
         "season": null,
         "reason": null,
@@ -2015,24 +2041,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/field-hockey",
             "reason": null,
             "recordCount": 45
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/fieldhockey/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2041,7 +2067,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2050,7 +2076,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2059,7 +2085,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2068,7 +2094,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2077,7 +2103,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2096,8 +2122,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-rowing",
         "season": null,
         "reason": null,
@@ -2288,16 +2314,16 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-rowing",
             "reason": null,
             "recordCount": 14
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2306,7 +2332,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2315,7 +2341,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2324,7 +2350,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2333,7 +2359,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2342,7 +2368,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2361,8 +2387,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-cross-country",
         "season": null,
         "reason": null,
@@ -2631,24 +2657,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-cross-country",
             "reason": null,
             "recordCount": 20
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -2657,7 +2683,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2666,7 +2692,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2675,7 +2701,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2684,7 +2710,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2693,7 +2719,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -2712,8 +2738,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
         "season": null,
         "reason": null,
@@ -3183,7 +3209,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
-            "metadataCheckedAt": "2026-11-12T17:11:45.266Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "f3912aaba48ddb65778ea210",
@@ -3196,7 +3222,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
-            "metadataCheckedAt": "2026-11-15T16:01:22.135Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "16b2d0e28490dc53f40dee2e",
@@ -3209,7 +3235,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
-            "metadataCheckedAt": "2026-11-15T00:17:34.836Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "6f49cb348bc014e8655402e9",
@@ -3222,7 +3248,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
-            "metadataCheckedAt": "2026-11-09T07:12:47.629Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "24ac3e0b76c0aa4134398657",
@@ -3235,7 +3261,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
-            "metadataCheckedAt": "2026-11-15T00:17:34.836Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "91f5aae959461ba40f4cb633",
@@ -3513,32 +3539,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-ice-hockey",
             "reason": null,
             "recordCount": 59
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/icehockey-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 2
@@ -3547,7 +3573,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3556,7 +3582,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3565,7 +3591,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3574,7 +3600,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3583,7 +3609,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3602,8 +3628,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-lacrosse",
         "season": null,
         "reason": null,
@@ -3872,24 +3898,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-lacrosse",
             "reason": null,
             "recordCount": 20
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/lacrosse-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -3898,7 +3924,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3907,7 +3933,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3916,7 +3942,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3925,7 +3951,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3934,7 +3960,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -3953,8 +3979,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-soccer",
         "season": null,
         "reason": null,
@@ -4087,7 +4113,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-soccer",
-            "metadataCheckedAt": "2026-11-13T12:39:41.235Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "c38b7d7a670c683ecd182b74",
@@ -4100,7 +4126,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-soccer",
-            "metadataCheckedAt": "2026-11-10T03:08:25.743Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "dc65e0c4d4febe4aee00a4b1",
@@ -4113,7 +4139,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-soccer",
-            "metadataCheckedAt": "2026-11-15T07:06:59.059Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "83444a2a768238deac5b5b73",
@@ -4126,7 +4152,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-soccer",
-            "metadataCheckedAt": "2026-11-15T07:06:59.059Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "fe32fa1c71bbf81d83fe513c",
@@ -4139,7 +4165,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-soccer",
-            "metadataCheckedAt": "2026-11-09T07:12:47.629Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "d4098b6cb3a6f117009cf978",
@@ -4509,32 +4535,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-soccer",
             "reason": null,
             "recordCount": 42
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.m.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4543,7 +4569,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4552,7 +4578,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4561,7 +4587,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4570,7 +4596,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4579,7 +4605,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4598,8 +4624,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
         "season": null,
         "reason": null,
@@ -4680,7 +4706,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
-            "metadataCheckedAt": "2026-11-15T07:06:59.059Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "b626bcd9569ff13ea1c306d7",
@@ -4693,7 +4719,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
-            "metadataCheckedAt": "2026-11-15T16:01:22.135Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "b26cd75ca608434f657a5ce4",
@@ -4706,7 +4732,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
-            "metadataCheckedAt": "2026-11-11T16:37:23.431Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "533db8361f2b07457377616d",
@@ -4719,7 +4745,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
-            "metadataCheckedAt": "2026-11-15T16:01:22.135Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "2047a30c431fdbeda5cc087f",
@@ -4732,7 +4758,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
-            "metadataCheckedAt": "2026-11-11T07:03:04.958Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "3d6aefde98f9258160580cbe",
@@ -4881,24 +4907,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-swimming-and-diving",
             "reason": null,
             "recordCount": 21
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/swimming-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -4907,7 +4933,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4916,7 +4942,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4925,7 +4951,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4934,7 +4960,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4943,7 +4969,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -4962,8 +4988,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-tennis",
         "season": null,
         "reason": null,
@@ -5044,7 +5070,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-tennis",
-            "metadataCheckedAt": "2026-11-09T19:17:59.087Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "db3d0f4a1aafb76ed82d6311",
@@ -5057,7 +5083,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-tennis",
-            "metadataCheckedAt": "2026-11-09T19:17:59.087Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "1cbfd288559f3d4554ea270e",
@@ -5070,7 +5096,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-tennis",
-            "metadataCheckedAt": "2026-11-09T19:17:59.087Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "edd24b5329bec58cb058385a",
@@ -5083,7 +5109,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-tennis",
-            "metadataCheckedAt": "2026-11-10T03:08:25.743Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "b8049d7b0a50305f0f7cd396",
@@ -5096,7 +5122,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-tennis",
-            "metadataCheckedAt": "2026-11-10T03:08:25.743Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "1cd1d5e88671e2b720c9b0e2",
@@ -5180,24 +5206,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-tennis",
             "reason": null,
             "recordCount": 16
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5206,7 +5232,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5215,7 +5241,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5224,7 +5250,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5233,7 +5259,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5242,7 +5268,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5261,8 +5287,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-track-and-field",
         "season": null,
         "reason": null,
@@ -5316,7 +5342,8 @@
             "imageAlt": "TTC Wide",
             "author": null,
             "publisher": "Boston University Athletics",
-            "discoverySourceUrl": "https://www.goterriers.com/sports/mens-track-and-field"
+            "discoverySourceUrl": "https://www.goterriers.com/sports/mens-track-and-field",
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "98d6dffafd1618faaaabc8d2",
@@ -5329,7 +5356,7 @@
             "author": null,
             "publisher": "Boston University Athletics",
             "discoverySourceUrl": "https://www.goterriers.com/sports/mens-track-and-field",
-            "metadataCheckedAt": "2026-11-09T19:17:59.087Z"
+            "metadataCheckedAt": "2027-01-02T11:56:30.210Z"
           },
           {
             "id": "47a896118a38ddd9bfb35542",
@@ -5478,24 +5505,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-track-and-field",
             "reason": null,
             "recordCount": 16
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5504,7 +5531,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5513,7 +5540,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5522,7 +5549,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5531,7 +5558,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5540,7 +5567,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5559,8 +5586,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/mens-track-and-field",
         "season": null,
         "reason": null,
@@ -5773,24 +5800,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/mens-track-and-field",
             "reason": null,
             "recordCount": 16
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-men/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -5799,7 +5826,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5808,7 +5835,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5817,7 +5844,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5826,7 +5853,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5835,7 +5862,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -5854,8 +5881,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/softball",
         "season": null,
         "reason": null,
@@ -6058,32 +6085,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/softball",
             "reason": null,
             "recordCount": 15
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/baseball/college-softball/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/softball/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -6092,7 +6119,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6101,7 +6128,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6110,7 +6137,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6119,7 +6146,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6128,7 +6155,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6147,8 +6174,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-cross-country",
         "season": null,
         "reason": null,
@@ -6415,24 +6442,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-cross-country",
             "reason": null,
             "recordCount": 20
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/cross-country-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -6441,7 +6468,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6450,7 +6477,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6459,7 +6486,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6468,7 +6495,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6477,7 +6504,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6496,8 +6523,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-golf",
         "season": null,
         "reason": null,
@@ -6714,24 +6741,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-golf",
             "reason": null,
             "recordCount": 16
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/golf-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -6740,7 +6767,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6749,7 +6776,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6758,7 +6785,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6767,7 +6794,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6776,7 +6803,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -6795,8 +6822,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-ice-hockey",
         "season": null,
         "reason": null,
@@ -7459,32 +7486,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-ice-hockey",
             "reason": null,
             "recordCount": 51
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/womens-college-hockey/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/icehockey-women/nc/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -7493,7 +7520,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7502,7 +7529,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7511,7 +7538,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7520,7 +7547,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7529,7 +7556,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7548,8 +7575,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-lacrosse",
         "season": null,
         "reason": null,
@@ -7804,24 +7831,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-lacrosse",
             "reason": null,
             "recordCount": 19
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/lacrosse-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -7830,7 +7857,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7839,7 +7866,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7848,7 +7875,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7857,7 +7884,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7866,7 +7893,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -7885,8 +7912,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-crew",
         "season": null,
         "reason": null,
@@ -8116,24 +8143,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-crew",
             "reason": null,
             "recordCount": 17
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/rowing/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -8142,7 +8169,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8151,7 +8178,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8160,7 +8187,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8169,7 +8196,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8178,7 +8205,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8197,8 +8224,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-soccer",
         "season": null,
         "reason": null,
@@ -8813,32 +8840,32 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-soccer",
             "reason": null,
             "recordCount": 47
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.ncaa.w.1/news?limit=100",
             "reason": "publisher-feed-filtered-verified-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/soccer-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -8847,7 +8874,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8856,7 +8883,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8865,7 +8892,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8874,7 +8901,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8883,7 +8910,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -8902,8 +8929,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-swimming-and-diving",
         "season": null,
         "reason": null,
@@ -9181,24 +9208,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-swimming-and-diving",
             "reason": null,
             "recordCount": 21
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/swimming-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -9207,7 +9234,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9216,7 +9243,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9225,7 +9252,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9234,7 +9261,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9243,7 +9270,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9262,8 +9289,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-tennis",
         "season": null,
         "reason": null,
@@ -9543,24 +9570,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-tennis",
             "reason": null,
             "recordCount": 21
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/tennis-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -9569,7 +9596,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9578,7 +9605,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9587,7 +9614,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9596,7 +9623,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9605,7 +9632,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9624,8 +9651,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-track-and-field",
         "season": null,
         "reason": null,
@@ -9800,24 +9827,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-track-and-field",
             "reason": null,
             "recordCount": 13
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-indoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -9826,7 +9853,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9835,7 +9862,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9844,7 +9871,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9853,7 +9880,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9862,7 +9889,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -9881,8 +9908,8 @@
       },
       "news": {
         "status": "ok",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-        "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+        "lastSuccessAt": "2027-01-02T11:56:30.210Z",
         "sourceUrl": "https://www.goterriers.com/sports/womens-track-and-field",
         "season": null,
         "reason": null,
@@ -10057,24 +10084,24 @@
         "sources": [
           {
             "status": "ok",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.goterriers.com/sports/womens-track-and-field",
             "reason": null,
             "recordCount": 13
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.heartlandcollegesports.com/feed/",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
           },
           {
             "status": "empty",
-            "lastAttemptAt": "2027-01-02T01:37:17.780Z",
-            "lastSuccessAt": "2027-01-02T01:37:17.780Z",
+            "lastAttemptAt": "2027-01-02T11:56:30.210Z",
+            "lastSuccessAt": "2027-01-02T11:56:30.210Z",
             "sourceUrl": "https://www.ncaa.com/news/trackfield-outdoor-women/d1/rss.xml",
             "reason": "publisher-feed-filtered-school-and-sport",
             "recordCount": 0
@@ -10083,7 +10110,7 @@
       },
       "schedule": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10092,7 +10119,7 @@
       },
       "roster": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10101,7 +10128,7 @@
       },
       "recruitingAnnouncements": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10110,7 +10137,7 @@
       },
       "recruitingBoard": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
@@ -10119,7 +10146,7 @@
       },
       "recruitingOffers": {
         "status": "unavailable",
-        "lastAttemptAt": "2027-01-02T01:37:17.780Z",
+        "lastAttemptAt": "2027-01-02T11:56:30.210Z",
         "lastSuccessAt": null,
         "sourceUrl": null,
         "season": null,
